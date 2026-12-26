@@ -31,8 +31,8 @@ jobs:
           size=$(stat -c %s _site/index.html)
           sha=$(sha256sum _site/index.html | cut -d' ' -f1)
           echo "size=$size sha256=$sha"
-          test "$size" = "50254872"
-          test "$sha" = "a166b591d44f507d66c9713e351f0a7b1e9db9e714fbae3a9440ab2f5e70b678"
+          test "$size" = "24709693"
+          test "$sha" = "e56072312ff7d9053661cbd4e4026da54cd8ce12a5294b911ec226cef544cd8e"
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
         with:
